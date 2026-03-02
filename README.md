@@ -305,5 +305,3 @@ This exercise demonstrates:
 * Automation of code security scanning
 * Detection of real injection flaws
 * DevSecOps integration in modern pipelines
-
-Tell me how you'd like to structure your final portfolio.
